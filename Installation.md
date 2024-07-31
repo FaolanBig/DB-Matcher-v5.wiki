@@ -67,7 +67,15 @@ dies wurde auf Debian@Kernel_6.6.0@Xfce_4.18.4 (Kali Linux@Kali_2024.2) und Ubun
 3. Öffnen Sie das Terminal Ihrer Wahl in diesem Verzeichnis
 4. führen Sie den folgenden Befehl aus (nur bei der ersten Ausführung)
 
+```
 dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && copy .\recoveryMenu.txt .\bin\Debug\net8.0\ && dotnet run
+```
+
+3. Nach der ersten Ausführung kann DB-Matcher-v5 durch Ausführen des folgenden Befehls in dem Verzeichnis, das *DB-Matcher-v5.sln* enthält, gestartet werden
+
+```
+dotnet run
+```
 
 ### Manuelle Installation (Linux) mit git
 
@@ -76,11 +84,15 @@ dies wurde auf Debian@Kernel_6.6.0@Xfce_4.18.4 (Kali Linux@Kali_2024.2) und Ubun
 1. Öffnen Sie das Terminal Ihres Rechners in dem Verzeichnis, in dem Sie DB-Matcher-v5 installieren möchten
 2. Kopieren Sie einfach den folgenden Befehl und fügen Sie ihn in das Terminal ein 
 
-    git clone https://github.com/FaolanBig/DB-Matcher-v5 && cd \DB-Matcher-v5\ && dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && copy .\recoveryMenu.txt .\bin\Debug\net8.0\ && dotnet run
+```
+git clone https://github.com/FaolanBig/DB-Matcher-v5 && cd \DB-Matcher-v5\ && dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && copy .\recoveryMenu.txt .\bin\Debug\net8.0\ && dotnet run
+```
 
 3. Nach der ersten Ausführung kann DB-Matcher-v5 durch Ausführen des folgenden Befehls in dem Verzeichnis, das *DB-Matcher-v5.sln* enthält, gestartet werden
 
-    dotnet run
+```
+dotnet run
+```
 
 # English
 
@@ -130,7 +142,9 @@ then follow these steps:
 
 *cmd or powershell*
 
-    dotnet run
+```
+dotnet run
+```
 
 ## Linux
 
@@ -143,7 +157,9 @@ this was tested on Debian@Kernel_6.6.0@Xfce_4.18.4 (Kali Linux@Kali_2024.2) and 
 3. open the terminal of your choice in this directory
 4. execute the following command (only when executing the first time)
 
-    dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && copy .\recoveryMenu.txt .\bin\Debug\net8.0\ && dotnet run
+```
+dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && copy .\recoveryMenu.txt .\bin\Debug\net8.0\ && dotnet run
+```
 
 ### Manual installation (Linux) with git
 
@@ -152,8 +168,12 @@ this was tested on Debian@Kernel_6.6.0@Xfce_4.18.4 (Kali Linux@Kali_2024.2) and 
 1. open the terminal of your coice in the directory in which you want to install DB-Matcher-v5
 2. simply copy-and-paste the command below in the terminal and hit 
 
-    git clone https://github.com/FaolanBig/DB-Matcher-v5 && cd \DB-Matcher-v5\ && dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && copy .\recoveryMenu.txt .\bin\Debug\net8.0\ && dotnet run
+```
+git clone https://github.com/FaolanBig/DB-Matcher-v5 && cd \DB-Matcher-v5\ && dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && copy .\recoveryMenu.txt .\bin\Debug\net8.0\ && dotnet run
+```
 
 3. after the first execution DB-Matcher-v5 can be launched by running the following command in the directory containing *DB-Matcher-v5.sln*
 
-    dotnet run
+```
+dotnet run
+```
