@@ -5,8 +5,13 @@
 - [x] [Windows 10/11](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Installation#windows-1011)
 - [x] [Linux](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Installation#linux)
 
+### [Hilfe&Fehlerbehebung](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#deutsch-german)
+
 ## English
 ### [Install](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Installation#english)
 
 - [x] [Windows 10/11](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Installation#windows-1011-1)
 - [x] [Linux](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Installation#linux-1)
+
+
+### [Help&Troubleshooting](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#english)
