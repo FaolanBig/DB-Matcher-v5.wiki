@@ -132,6 +132,8 @@ then follow these steps:
 
     dotnet run
 
+## Linux
+
 ### Manual installation (Linux) without git
 
 this was tested on Debian@Kernel_6.6.0@Xfce_4.18.4 (Kali Linux@Kali_2024.2) and Ubuntu 24.04 LTS
