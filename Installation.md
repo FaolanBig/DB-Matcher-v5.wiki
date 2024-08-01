@@ -85,7 +85,7 @@ dies wurde auf Debian@Kernel_6.6.0@Xfce_4.18.4 (Kali Linux@Kali_2024.2) und Ubun
 2. Kopieren Sie einfach den folgenden Befehl und fügen Sie ihn in das Terminal ein 
 
 ```
-git clone https://github.com/FaolanBig/DB-Matcher-v5 && cd /DB-Matcher-v5/ && dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && cp ./recoveryMenu.txt ./bin/Debug/net8.0/ && dotnet run
+git clone https://github.com/FaolanBig/DB-Matcher-v5 && cd ./DB-Matcher-v5/ && dotnet add package npoi && dotnet add package SeriLog && dotnet add package SeriLog.Sinks.Console && dotnet add package SeriLog.Sinks.File && dotnet restore && dotnet build && cp ./recoveryMenu.txt ./bin/Debug/net8.0/ && dotnet run
 ```
 
 3. Nach der ersten Ausführung kann DB-Matcher-v5 durch Ausführen des folgenden Befehls in dem Verzeichnis, das *DB-Matcher-v5.sln* enthält, gestartet werden
