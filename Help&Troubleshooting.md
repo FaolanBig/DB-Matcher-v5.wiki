@@ -95,3 +95,79 @@
 
 #### Enter `recovery menu`
 > hit `ESC`-key on program startup
+
+#### Description
+
+##### `exit` `~0`
+
+> DB-Matcher-v5 can be terminated or restarted from the `Recovery Menu` here.
+
+##### `view settings` `~1`
+> shows the current configuration of DB-Matcher-v5. If the program has not yet been configured, this can be done [here](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#run-launcher-for-editing-settings)
+
+##### `run launcher for editing settings` `~2`
+> An interactive dialog is started with which ALL settings are updated.
+
+> ℹ️ ON/OFF settings can be set with YES `y` or NO `n`.
+
+* `automatically use settings file instead of user dialog (y/n):` (recommended: `y`)
+  * `y` ▶️ when starting DB-Matcher-v5, the manual configuration is skipped and the settings that are currently set [here](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#run-launcher-for-editing-settings) are used instead. Practical if the same settings are used frequently. Saves time when using DB-Matcher-v5 repeatedly.
+  * `n` ▶️ The settings must be reset EVERY time DB-Matcher-v5 is started. Practical if different settings are frequently required. More time-consuming.
+
+* `use big logo at startUp (y/n):` (recommended: `y`)
+  * `y` ▶️ The blue banner of DB-Matcher-v5 is loaded and displayed at startup in the terminal.
+  * `n` ▶️ The classic DB-Matcher-v5 menu ribbon is displayed. Activate if display problems occur with the banner.
+
+* `skip data file setup at startUp (y/n):` (recommended: `y`)
+  * `y` ▶️ The dialog for creating a `Data File` is skipped when starting DB-Matcher-v5. The `Data File` can be configured at any time in the [Recovery Menu](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#recovery-menu) under [launch data file agent](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4). Saves time. Practical if either no `Data File` or the same one is needed several times.
+  * `n` ▶️ At EVERY start of DB-Matcher-v5 you are asked whether a `Data File` should be created or the existing one deleted. Practical if other `Data File` configurations are frequently used. More time-consuming.
+> ℹ️ A detailed explanation of the `Data File` and its use can be found [here](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4)
+
+* `skip ask to use data file (y/n)` (recommended: `y`)
+  * `y` ▶️ When starting DB-Matcher-v5, you are not asked whether the existing `Data File` should be used. If one has already been configured, it will be used. Saves time.
+  * `n` ▶️ At EVERY start of DB-Matcher-v5 you are asked whether the `Data File` should be used. More time consuming
+
+* `verbose output (y/n)` (recommended: `n`)
+  * `y` ▶️ A detailed process analysis is displayed while DB-Matcher-v5 matches the databases. Leads to significantly longer calculation times. The remaining time required for the calculation is not displayed. Only activate if the processes are to be checked by DB-Matcher-v5 or during debugging.
+  * `n` ▶️ During the calculation, only a progress bar and the time remaining for the calculation are displayed. Leads to significantly shorter calculation times.
+
+* `always write results (y/n)` (recommended: `y`)
+  * `y` ▶️ The results of the matching are always written to the Excel table. 
+  * `n` ▶️ The results of the matching are NOT saved. Only activate if Only activate if the processes are to be checked by DB-Matcher-v5 or when debugging. Only useful in combination with the activation of `verbose output`.
+
+* `get an auditive feedback when finishing processes (beep) (y/n)`
+  * `y` ▶️ When a process (preparation, calculation, saving) is finished, the standard console warning tone is emitted (~beep). Useful if larger databases are matched and the processes take more time. If you let DB-Matcher-v5 work in the background, you will be notified audibly when the task is complete.
+  * `n` ▶️ No sound is emitted. Useful for faster calculations (~smaller databases), frequent use (the beeping can otherwise be a bit annoying) or when DB-Matcher-v5 is running in the foreground.
+
+* `automatically open newly generated excel-file in excel (y/n)` (recommended: `y`)
+  * `y` ▶️ Once the calculation has been completed, Excel is started by DB-Matcher-v5 and the new Excel table is opened. Practical if the results are to be used directly.
+  * `n` ▶️ Excel is not started after the calculation has been completed and the new Excel table is not opened. Useful if the results are not to be used directly.
+> ℹ️ This function is only available if DB-Matcher-v5 is running on Windows 10/11
+
+* `path to excel.exe - enter value (default: C:\Program Files\Microsoft Office\root\Office16\EXCEL.EXE)` (recommended: `~empty`)
+  * `~empty` ▶️ If the entry is left blank (only ENTER is pressed), the `default` path is used to start Excel. This is where Excel is usually located. If an error message appears stating that Excel.exe could not be found, a manual path entry is necessary.
+  * `~Path` ▶️ Enter the path to Excel.exe here. Usually only necessary if a user-defined path was specified during the installation of Excel or Office.
+> ℹ️ If you are not sure, leave the entry blank and just press ENTER.
+> ℹ️ After the entry (whether blank or not), you will be asked to confirm the path. Check the path again. If the entry is correct, confirm with `y`, if you want to change the path to Excel.exe again, press `n`.#
+
+* `continue and save new settings? (y/n):`
+  * `y` ▶️ The new configuration is saved and is available from now on. This option overwrites the previous configuration. DB-Matcher-v5 must now be restarted.
+  * `n` ▶️ The configuration is canceled and you return to the [Recovery Menu](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#recovery-menu).
+
+##### `edit setting file manually` `~3`
+> An external text editor is opened with which the settings can be edited directly (Windows: `Editor`; Linux: `Nano`). After editing the settings externally, DB-Matcher-v5 must be restarted.
+
+##### `launch data file agent` `~4`
+> ℹ️ The `data file` is a feature with which known matches in the databases can be included in the calculation.
+>> Example: `data file`: `BOS` ---> `AWT` ▶️ `BOS.123456` == `AWT.1234565` (LD-Value: `0`)
+
+* `Create DATA file (y/n):`
+  * `y` ▶️ Starts the configuration of the `Data File`.
+  * `n` ▶️ Exits the [Data File Agent](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4) and takes you back to the [Recovery Menu](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#recovery-menu).
+
+* `Enter the known matches`
+  * `Primary input` ▶️ Input of the first partner (e.g. `BOS`)
+  * Secondary input:` ▶️ Input of the second partner (e.g. `AWT`)
+
+> ℹ️ Exit `Data File Mode` at any time by entering `DIREXIT` instead of `Input primary:` or `Input secondary:` and confirm with ENTER. DB-Matcher-v5 must now be restarted. After the restart, the `data file` is ready for use.
+> ℹ️ To display or delete the currently configured `data file`, start the [Recovery Agent](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4) in the [Recovery Menu](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#recovery-menu).
