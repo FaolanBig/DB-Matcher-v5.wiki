@@ -85,6 +85,9 @@
 > ℹ️ Verlassen Sie den `Data File Mode` jederzeit, indem Sie `DIREXIT` anstelle von `Eingabe primär:` oder `Eingabe sekundär:` eingeben und mit ENTER bestätigen. DB-Matcher-v5 muss nun neu gestartet werden. Nach dem Neustart ist das `data file` für die Verwendung bereit.
 > ℹ️ Zum Anzeigen oder Löschen des aktuell konfigurierten `data file`, starten Sie den [Recovery Agent](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4) im [Recovery Menu](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#recovery-menu).
 
+##### `check for updates` `~5`
+> Prüft, ob eine neuere Version von DB-Matcher-v5 verfügbar ist.
+
 # English
 
 > Please report software problems of any kind.
@@ -171,3 +174,6 @@
 
 > ℹ️ Exit `Data File Mode` at any time by entering `DIREXIT` instead of `Input primary:` or `Input secondary:` and confirm with ENTER. DB-Matcher-v5 must now be restarted. After the restart, the `data file` is ready for use.
 > ℹ️ To display or delete the currently configured `data file`, start the [Recovery Agent](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4) in the [Recovery Menu](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#recovery-menu).
+
+##### `check for updates` `~5`
+> Checks whether a newer version of DB-Matcher-v5 is available.
