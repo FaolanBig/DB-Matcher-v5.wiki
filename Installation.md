@@ -2,6 +2,8 @@
 
 ## Windows 10/11
 
+> ℹ️ DB-Matcher-v5 arbeitet in `Windows Powershell` ca. 14% schneller als in `cmd.exe`
+
 ### Direkt ausführbar
 
 1. Laden Sie das neueste Release unter dem [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) herunter (entweder .zip oder .7z)
@@ -97,6 +99,8 @@ dotnet run
 # English
 
 ## Windows 10/11
+
+> ℹ️ DB-Matcher-v5 works approximately 14% faster in `Windows Powershell` than in `cmd.exe`.
 
 ### Manual installation (Windows 10/11) without git
 
