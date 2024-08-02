@@ -1,10 +1,8 @@
 # Deutsch (German)
 
-```
-Bitte melden Sie Softwareprobleme jeglicher Art.
-Dies hilft, DB-Matcher-v5 zu verbessern und weiterzuentwickeln.
-Klicken Sie zum Melden eines softwarebedingten Problems [hier](https://github.com/FaolanBig/DB-Matcher-v5/issues/new).
-```
+> Bitte melden Sie Softwareprobleme jeglicher Art.
+> Dies hilft, DB-Matcher-v5 zu verbessern und weiterzuentwickeln.
+> Klicken Sie zum Melden eines softwarebedingten Problems [hier](https://github.com/FaolanBig/DB-Matcher-v5/issues/new).
 
 ## Manual
 
@@ -73,15 +71,18 @@ Klicken Sie zum Melden eines softwarebedingten Problems [hier](https://github.co
 > Es wird ein externer Texteditor geöffnet, mit welchem die Einstellungen direkt bearbeitet werden können (Windows: `Editor`; Linux: `Nano`). Nach dem externen Bearbeiten der Einstellungen muss DB-Matcher-v5 neu gestartet werden.
 
 ##### `launch data file agent` `~4`
-> ℹ️ Das `Data File` ist ein Feature, mit dem
+> ℹ️ Das `Data File` ist ein Feature, mit dem bekannte Übereinstimmungen in den Datenbanken in die Berechnung mit einbezogen werden können.
+>> Beispiel: `data file`: BOS ---> AWT ▶️ BOS.123456 == AWT.1234565 (LD-Value: `0`)
+
+* `Create DATA file (y/n):`
+  * `y` ▶️ 
+  * `n` ▶️ Verlässt den
 
 # English
 
-```
-Please report software problems of any kind.
-This helps to improve and further develop DB-Matcher-v5.
-To report a software-related problem, click [here](https://github.com/FaolanBig/DB-Matcher-v5/issues/new).
-```
+> Please report software problems of any kind.
+> This helps to improve and further develop DB-Matcher-v5.
+> To report a software-related problem, click [here](https://github.com/FaolanBig/DB-Matcher-v5/issues/new).
 
 ## Manual
 
