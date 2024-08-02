@@ -14,10 +14,32 @@ Klicken Sie zum Melden eines softwarebedingten Problems [hier](https://github.co
 
 #### Beschreibung
 
-##### `view settings`
-> zeigt die aktuelle Konfiguration von DB-Matcher-v5 an. Falls das Programm noch nicht konfiguriert wurde, kann dies [hier]() getan werden
+##### `exit` `~0`
 
-##### `run launcher for editing settings`
+> Hier kann DB-Matcher-v5 aus dem `Recovery Menu` beendet oder neu gestartet werden.
+
+##### `view settings` `~1`
+> zeigt die aktuelle Konfiguration von DB-Matcher-v5 an. Falls das Programm noch nicht konfiguriert wurde, kann dies [hier](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#run-launcher-for-editing-settings) getan werden
+
+##### `run launcher for editing settings` `~2`
+> Es wird ein interaktiver Dialog gestartet, mit welchem ALLE Einstellungen aktualisiert werden.
+
+> ℹ️ ON/OFF-Einstellungen können mit JA `y` oder NEIN `n` gesetzt werden.
+
+* `automatically use settings file instead of user dialog (y/n):` (empfohlen: `y`)
+  * `y` ▶️ beim Starten von DB-Matcher-v5 wird die manuelle Konfiguration übersprungen und stattdessen die Einstellungen verwendet, welche [hier](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#run-launcher-for-editing-settings) gerade gesetzt werden. Praktisch, wenn häufig die gleichen Einstellungen verwendet werden. Spart Zeit bei wiederholtem Einsatz von DB-Matcher-v5.
+  * `n` ▶️ die Einstellungen müssen bei JEDEM Start von DB-Matcher-v5 neu gesetzt werden. Praktisch, wenn häufig unterschiedliche Einstellungen benötigt werden. Zeitaufwendiger.
+
+* `use big logo at startUp (y/n):` (empfohlen: `y`)
+  * `y` ▶️ Das blaue Banner von DB-Matcher-v5 wird beim Start im Terminal geladen und angezeigt.
+  * `n` ▶️ Das klassische Menü-Band von DB-Matcher-v5 wird angezeigt. Aktivieren, wenn Darstellungsprobleme beim Banner auftreten.
+
+* `skip data file setup at startUp (y/n):` (empfohlen: `y`)
+  * `y` ▶️ Der Dialog zum Erstellen eines `Data Files` wird beim Starten von DB-Matcher-v5 übersprungen. Das `Data File` kann jederzeit im `Recovery Menu` 
+
+##### `edit setting file manually` `~3`
+
+##### `launch data file agent` `~4`
 
 # English
 
