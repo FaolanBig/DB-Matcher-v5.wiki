@@ -83,6 +83,7 @@
   * `Eingabe sekundär:` ▶️ Eingabe des zweiten Partners (z.B. `AWT`)
 
 > ℹ️ Verlassen Sie den `Data File Mode` jederzeit, indem Sie `DIREXIT` anstelle von `Eingabe primär:` oder `Eingabe sekundär:` eingeben und mit ENTER bestätigen. DB-Matcher-v5 muss nun neu gestartet werden. Nach dem Neustart ist das `data file` für die Verwendung bereit.
+> ℹ️ Zum Anzeigen oder Löschen des aktuell konfigurierten `data file`
 
 # English
 
