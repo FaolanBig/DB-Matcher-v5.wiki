@@ -35,11 +35,14 @@ Klicken Sie zum Melden eines softwarebedingten Problems [hier](https://github.co
   * `n` ▶️ Das klassische Menü-Band von DB-Matcher-v5 wird angezeigt. Aktivieren, wenn Darstellungsprobleme beim Banner auftreten.
 
 * `skip data file setup at startUp (y/n):` (empfohlen: `y`)
-  * `y` ▶️ Der Dialog zum Erstellen eines `Data Files` wird beim Starten von DB-Matcher-v5 übersprungen. Das `Data File` kann jederzeit im `Recovery Menu` 
+  * `y` ▶️ Der Dialog zum Erstellen eines `Data Files` wird beim Starten von DB-Matcher-v5 übersprungen. Das `Data File` kann jederzeit im [Recovery Menu](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#recovery-menu) unter [launch data file agent](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4) konfiguriert werden. Spart Zeit. Praktisch, wenn entweder kein `Data File` benötigt wird oder mehrmals das gleiche.
+  * `n` ▶️ Bei JEDEM Start von DB-Matcher-v5 wird gefragt, ob eine `Data File` erstellt oder das bestehende verwendet werden soll. Praktisch, wenn häufig andere `Data File` Konfigurationen verwendet werden. Zeitaufwendiger.
+> ℹ️ eine genaue Erklärung des `Data Files` und seiner Verwendung kann [hier](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4) gefunden werden
 
 ##### `edit setting file manually` `~3`
 
 ##### `launch data file agent` `~4`
+> ℹ️ Das `Data File` ist ein Feature, mit dem
 
 # English
 
