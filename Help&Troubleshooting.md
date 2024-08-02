@@ -72,11 +72,17 @@
 
 ##### `launch data file agent` `~4`
 > ℹ️ Das `Data File` ist ein Feature, mit dem bekannte Übereinstimmungen in den Datenbanken in die Berechnung mit einbezogen werden können.
->> Beispiel: `data file`: BOS ---> AWT ▶️ BOS.123456 == AWT.1234565 (LD-Value: `0`)
+>> Beispiel: `data file`: `BOS` ---> `AWT` ▶️ `BOS.123456` == `AWT.1234565` (LD-Value: `0`)
 
 * `Create DATA file (y/n):`
-  * `y` ▶️ 
-  * `n` ▶️ Verlässt den
+  * `y` ▶️ Startet die Konfiguration des `Data File`
+  * `n` ▶️ Verlässt den [Data File Agent](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#launch-data-file-agent-4) und bringt Sie zurück in das [Recovery Menu](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Help&Troubleshooting#recovery-menu).
+
+* `Eingabe der bekannten Übereinstimmungen`
+  * `Eingabe primär:` ▶️ Eingabe des ersten Partners (z.B. `BOS`)
+  * `Eingabe sekundär:` ▶️ Eingabe des zweiten Partners (z.B. `AWT`)
+
+> ℹ️ Verlassen Sie den `Data File Mode` jederzeit, indem Sie `DIREXIT` anstelle von `Eingabe primär:` oder `Eingabe sekundär:` eingeben und mit ENTER bestätigen. DB-Matcher-v5 muss nun neu gestartet werden. Nach dem Neustart ist das `data file` für die Verwendung bereit.
 
 # English
 
