@@ -8,8 +8,16 @@ Klicken Sie zum Melden eines softwarebedingten Problems [hier](https://github.co
 
 ## Manual
 
-#### Öffnen des `recovery menu`
+### `recovery menu`
+* `recovery menu` starten
 > Drücken Sie die `ESC`-Taste beim Starten von DB-Matcher-v5
+
+#### Beschreibung
+
+##### `view settings`
+> zeigt die aktuelle Konfiguration von DB-Matcher-v5 an. Falls das Programm noch nicht konfiguriert wurde, kann dies [hier]() getan werden
+
+##### `run launcher for editing settings`
 
 # English
 
