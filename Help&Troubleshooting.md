@@ -46,7 +46,7 @@
 
 * `always write results (y/n)` (empfohlen: `y`)
   * `y` ▶️ Die Ergebnisse des Matchings werden immer in die Excel-Tabelle geschrieben. 
-  * `n` ▶️ Die Ergebnisse des Matchings werden NICHT gespeichert. Nur aktivieren, wenn Nur aktivieren, wenn die Prozesse von DB-Matcher-v5 überprüft werden sollen oder beim Debuggen. Nur sinnvoll in Kombination mit der Aktivierung von `verbose output`.
+  * `n` ▶️ Die Ergebnisse des Matchings werden NICHT gespeichert. Nur aktivieren, wenn die Prozesse von DB-Matcher-v5 überprüft werden sollen oder beim Debuggen. Nur sinnvoll in Kombination mit der Aktivierung von `verbose output`.
 
 * `get an auditive feedback when finishing processes (beep) (y/n)`
   * `y` ▶️ Wenn ein Prozess (Vorbereitung, Berechnung, Speichern) beendet wird, wird der Standard-Konsolenwarnton ausgegeben (~beep). Praktisch, wenn größere Datenbanken gematched werden und die Prozesse mehr Zeit in Anspruch nehmen. Lassen Sie DB-Matcher-v5 im Hintergrund arbeiten, so werden Sie auditiv benachrichtigt, wenn die Aufgabe abgeschlossen ist.
@@ -137,7 +137,7 @@
 
 * `always write results (y/n)` (recommended: `y`)
   * `y` ▶️ The results of the matching are always written to the Excel table. 
-  * `n` ▶️ The results of the matching are NOT saved. Only activate if Only activate if the processes are to be checked by DB-Matcher-v5 or when debugging. Only useful in combination with the activation of `verbose output`.
+  * `n` ▶️ The results of the matching are NOT saved. Only activate if the processes are to be checked by DB-Matcher-v5 or when debugging. Only useful in combination with the activation of `verbose output`.
 
 * `get an auditive feedback when finishing processes (beep) (y/n)`
   * `y` ▶️ When a process (preparation, calculation, saving) is finished, the standard console warning tone is emitted (~beep). Useful if larger databases are matched and the processes take more time. If you let DB-Matcher-v5 work in the background, you will be notified audibly when the task is complete.
