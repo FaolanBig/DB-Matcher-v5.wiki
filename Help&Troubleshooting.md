@@ -52,6 +52,23 @@
   * `y` ▶️ Wenn ein Prozess (Vorbereitung, Berechnung, Speichern) beendet wird, wird der Standard-Konsolenwarnton ausgegeben (~beep). Praktisch, wenn größere Datenbanken gematched werden und die Prozesse mehr Zeit in Anspruch nehmen. Lassen Sie DB-Matcher-v5 im Hintergrund arbeiten, so werden Sie auditiv benachrichtigt, wenn die Aufgabe abgeschlossen ist.
   * `n` ▶️ Es wird kein Ton ausgegeben. Praktisch bei schnelleren Berechnungen (~kleinere Datenbanken), häufiger Verwendung (das Piepen kann sonst ein wenig nervig werden) oder wenn DB-Matcher-v5 im Vordergrund läuft.
 
+* `visualize matching grade with color gradients (y/n)` (empfohlen: `y`)
+  * `y` ▶️ Die Zelle, in welcher die Matching-Daten stehen, wird entsprechend des Ähnlichkeitgrades gefärbt. Praktisch, wenn die Ähnlichkeiten schnell und intuitiv betrachtet werden sollen.
+  * `n` ▶️ Keine Färbung der Zellen
+
+* `enable multi threading (y/n)`
+  * `y` ▶️ Die Berechnung wird in kleinere Teile aufgeteilt, welche parallel berechnet werden. Kann auf manchen Systemen zu kürzeren Berechnungszeiten führen. Nur empfohlen, wenn Ihr Computer vier(4) oder mehr CPU-Kerne/Logische Prozessoren besitzt.
+  * `n` ▶️ Die Berechnung wird nicht aufgeteilt, sondern sequentiell durchgeführt. Dies kann zu längeren Berechnungszeiten führen. Empfohlen, wenn Ihr Computer weniger als vier(4) CPU-Kerne/Logische Prozessoren besitzt.
+> Mehr zu Multi Threading erfahren Sie [hier](https://de.wikipedia.org/wiki/Multithreading) und [hier](https://www.storage-insider.de/was-ist-multithreading-a-1017586/). ❗ ACHTUNG: Beide Links verweisen auf externe Websites. Es wird keine Verantwortung für die Aktualität, Richtigkeit und Sicherheit der Websites und deren Inhalt(e) übernommen.
+
+* `enable new experimental multi threading (maybe unstable) (y/n)` (empfohlen: `n`)
+  * `y` ▶️ Aktivierung einer neuen Methode des Multi Threadings. Diese ist noch nicht vollständig entwickelt. Bei Verwendung ist die Stabilität von DB-Matcher-v5 nicht garantiert. Aktivierung NICHT empfohlen.
+  * `n` ▶️ Verwendung der stabilen Methode des Multi Threadings. Dringend empfohlen.
+
+* `number of threads - enter value (default: 4)`
+  * `~Eingabe` ▶️ Geben Sie hier die Anzahl der verfügbaren CPU-Kerne/Logische Prozessoren ein. Nur wirksam, falls das `experimentelle Threading` aktiviert ist. Ansonsten lassen Sie die Eingabe leer und bestätigen nur mit `ENTER`.
+> ℹ️ Diese Einstellung hat keine Auswirkung auf die Funktionalität des normalen Threadings.
+
 * `automatically open newly generated excel-file in excel (y/n)` (empfohlen: `y`)
   * `y` ▶️ Nach dem Abschluss der Berechnung wird Excel von DB-Matcher-v5 gestartet und die neue Excel-Tabelle geöffnet. Praktisch, wenn die Ergebnisse direkt verwendet werden sollen.
   * `n` ▶️ Excel wird nach dem Abschluss der Berechnung nicht gestartet und die neue Excel-Tabelle nicht geöffnet. Praktisch, wenn die Ergebnisse nicht direkt verwendet werden sollen.
@@ -142,6 +159,23 @@
 * `get an auditive feedback when finishing processes (beep) (y/n)`
   * `y` ▶️ When a process (preparation, calculation, saving) is finished, the standard console warning tone is emitted (~beep). Useful if larger databases are matched and the processes take more time. If you let DB-Matcher-v5 work in the background, you will be notified audibly when the task is complete.
   * `n` ▶️ No sound is emitted. Useful for faster calculations (~smaller databases), frequent use (the beeping can otherwise be a bit annoying) or when DB-Matcher-v5 is running in the foreground.
+
+* `visualize matching grade with color gradients (y/n)` (recommended: `y`)
+  * `y` ▶️ The cell containing the matching data is colored according to the degree of similarity. Practical if the similarities are to be viewed quickly and intuitively.
+  * `n` ▶️ No coloring of the cells
+
+* `enable multi threading (y/n)`
+  * `y` ▶️ The calculation is divided into smaller parts, which are calculated in parallel. Can lead to shorter calculation times on some systems. Only recommended if your computer has four (4) or more CPU cores/logical processors.
+  * `n` ▶️ The calculation is not split but performed sequentially. This can lead to longer calculation times. Recommended if your computer has fewer than four (4) CPU cores/logical processors.
+> You can find out more about multi-threading [here](https://de.wikipedia.org/wiki/Multithreading) and [here](https://www.storage-insider.de/was-ist-multithreading-a-1017586/). ATTENTION: Both links refer to external websites. No responsibility is taken for the topicality, correctness and security of the websites and their content(s).
+
+* `enable new experimental multi threading (maybe unstable) (y/n)` (recommended: `n`)
+  * `y` ▶️ Activation of a new method of multi-threading. This is not yet fully developed. If used, the stability of DB-Matcher-v5 is not guaranteed. Activation NOT recommended.
+  * `n` ▶️ Use of the stable method of multi-threading. Highly recommended.
+
+* `number of threads - enter value (default: 4)`
+  * `~Enter` ▶️ Enter the number of available CPU cores/logical processors here. Only effective if `experimental threading` is activated. Otherwise, leave the entry blank and only confirm with `ENTER`.
+> ℹ️ This setting has no effect on the functionality of normal threading.
 
 * `automatically open newly generated excel-file in excel (y/n)` (recommended: `y`)
   * `y` ▶️ Once the calculation has been completed, Excel is started by DB-Matcher-v5 and the new Excel table is opened. Practical if the results are to be used directly.
