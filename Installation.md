@@ -2,7 +2,7 @@
 
 ## Windows 10/11
 
-> ℹ️ DB-Matcher-v5 arbeitet in `Windows Powershell` ca. 14% schneller als in `cmd.exe`
+> ℹ️ DB-Matcher-v5 arbeitet in `Windows PowerShell` ca. 14% schneller als in `cmd.exe`
 
 ### Direkt ausführbar
 
