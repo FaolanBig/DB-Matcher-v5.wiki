@@ -1,15 +1,23 @@
+# ❗ IMPORTANT/WICHTIG ❗ 
+
+## Deutsch (German)
+> Die Softwarelösung `DB-Matcher-v5` kann auf unterschiedliche Arten installiert werden. Lesen Sie diese Seite aufmerksam und entscheiden Sie dann, welcher Weg für Sie der Beste ist (empfohlen: [Direkt ausführbar](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Installation/_edit#direkt-ausf%C3%BChrbar-empfohlen)).
+
+## English
+> The software solution `DB-Matcher-v5` can be installed in numerous ways. Read this page carefully, then decide which way of installation fits you the best (recommended: [Directly executable](https://github.com/FaolanBig/DB-Matcher-v5/wiki/Installation/_edit#directly-executable-recommended)).
+
 # Deutsch (German)
 
 ## Windows 10/11
 
 > ℹ️ DB-Matcher-v5 arbeitet in `Windows PowerShell` ca. 14% schneller als in `cmd.exe`
 
-### Direkt ausführbar
+### Direkt ausführbar (empfohlen)
 
 1. Laden Sie das neueste Release unter dem [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) herunter (entweder .zip oder .7z)
 2. Extrahieren Sie das Archiv (.zip oder .7z) in das gewünschte Zielverzeichnis
 3. Navigieren Sie in das extrahierte Verzeichnis
-4. Führen Sie DB-Matcher-v5.exe aus
+4. Führen Sie `DB-Matcher-v5.exe` aus
 
 
 ### Manuelle Installation (Windows 10/11) ohne Git
@@ -101,6 +109,13 @@ dotnet run --no-build
 ## Windows 10/11
 
 > ℹ️ DB-Matcher-v5 works approximately 14% faster in `Windows Powershell` than in `cmd.exe`.
+
+### Directly executable (recommended)
+
+1. download the latest release under the [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) (either .zip or .7z)
+2. extract the archive (.zip or .7z) to the desired target directory
+3. navigate to the extracted directory
+4. execute DB-Matcher-v5.exe
 
 ### Manual installation (Windows 10/11) without git
 
