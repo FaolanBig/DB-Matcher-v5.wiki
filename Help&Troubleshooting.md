@@ -56,7 +56,7 @@
   * `y` ▶️ Die Zelle, in welcher die Matching-Daten stehen, wird entsprechend des Ähnlichkeitgrades gefärbt. Praktisch, wenn die Ähnlichkeiten schnell und intuitiv betrachtet werden sollen.
   * `n` ▶️ Keine Färbung der Zellen
 
-* `enable multi threading (y/n)`
+* `enable multi threading (y/n) (empfohlen: `y`)`
   * `y` ▶️ Die Berechnung wird in kleinere Teile aufgeteilt, welche parallel berechnet werden. Kann auf manchen Systemen zu kürzeren Berechnungszeiten führen. Nur empfohlen, wenn Ihr Computer vier(4) oder mehr CPU-Kerne/Logische Prozessoren besitzt.
   * `n` ▶️ Die Berechnung wird nicht aufgeteilt, sondern sequentiell durchgeführt. Dies kann zu längeren Berechnungszeiten führen. Empfohlen, wenn Ihr Computer weniger als vier(4) CPU-Kerne/Logische Prozessoren besitzt.
 > Mehr zu Multi Threading erfahren Sie [hier](https://de.wikipedia.org/wiki/Multithreading) und [hier](https://www.storage-insider.de/was-ist-multithreading-a-1017586/). ❗ ACHTUNG: Beide Links verweisen auf externe Websites. Es wird keine Verantwortung für die Aktualität, Richtigkeit und Sicherheit der Websites und deren Inhalt(e) übernommen.
@@ -164,7 +164,7 @@
   * `y` ▶️ The cell containing the matching data is colored according to the degree of similarity. Practical if the similarities are to be viewed quickly and intuitively.
   * `n` ▶️ No coloring of the cells
 
-* `enable multi threading (y/n)`
+* `enable multi threading (y/n) (recommended: `y`)`
   * `y` ▶️ The calculation is divided into smaller parts, which are calculated in parallel. Can lead to shorter calculation times on some systems. Only recommended if your computer has four (4) or more CPU cores/logical processors.
   * `n` ▶️ The calculation is not split but performed sequentially. This can lead to longer calculation times. Recommended if your computer has fewer than four (4) CPU cores/logical processors.
 > You can find out more about multi-threading [here](https://de.wikipedia.org/wiki/Multithreading) and [here](https://www.storage-insider.de/was-ist-multithreading-a-1017586/). ATTENTION: Both links refer to external websites. No responsibility is taken for the topicality, correctness and security of the websites and their content(s).
