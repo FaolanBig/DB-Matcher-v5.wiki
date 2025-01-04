@@ -14,9 +14,9 @@
 
 ### Direkt ausführbar (empfohlen)
 
-1. Laden Sie das neueste Release unter dem [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) herunter (entweder .zip oder .7z)
+1. Laden Sie das neueste Release unter dem [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) herunter (entweder .zip oder .tar.gz)
 > Für Windows als [.zip](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_win_x86_64.zip) und [.tar.gz](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_win_x86_64.tar.gz)
-2. Extrahieren Sie das Archiv (.zip oder .7z) in das gewünschte Zielverzeichnis
+2. Extrahieren Sie das Archiv (.zip oder .tar.gz) in das gewünschte Zielverzeichnis
 3. Navigieren Sie in das extrahierte Verzeichnis
 4. Führen Sie `DB-Matcher-v5.exe` aus
 
@@ -71,11 +71,11 @@ Führen Sie dann die folgenden Schritte aus:
 
 ### Direkt ausführbar (empfohlen)
 
-1. Laden Sie das neueste Release unter dem [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) herunter (entweder .zip oder .7z)
+1. Laden Sie das neueste Release unter dem [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) herunter (entweder .zip oder .tar.gz)
 > Für Linux als [.zip](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_linux_x86_64.zip) und [.tar.gz](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_linux_x86_64.tar.gz)
-2. Extrahieren Sie das Archiv (.zip oder .7z) in das gewünschte Zielverzeichnis
+2. Extrahieren Sie das Archiv (.zip oder .tar.gz) in das gewünschte Zielverzeichnis
 3. Navigieren Sie in das extrahierte Verzeichnis
-4. Führen Sie `DB-Matcher-v5.exe` aus
+4. Führen Sie `DB-Matcher-v5` aus
 
 
 
@@ -123,11 +123,11 @@ dotnet run --no-build
 
 ### Directly executable (recommended)
 
-1. download the latest release under the [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) (either .zip or .7z)
+1. download the latest release under the [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) (either .zip or .tar.gz)
 > For Windows as [.zip](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_win_x86_64.zip) and [.tar.gz](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_win_x86_64.tar.gz)
-2. extract the archive (.zip or .7z) to the desired target directory
+2. extract the archive (.zip or .tar.gz) to the desired target directory
 3. navigate to the extracted directory
-4. execute DB-Matcher-v5.exe
+4. execute `DB-Matcher-v5.exe`
 
 ### Manual installation (Windows 10/11) without git
 
@@ -181,11 +181,11 @@ dotnet run --no-build
 
 ### Directly execuable (recommended)
 
-1. download the latest release under the [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) (either .zip or .7z)
+1. download the latest release under the [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) (either .zip or .tar.gz)
 > For Linux as [.zip](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_linux_x86_64.zip) and [.tar.gz](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_linux_x86_64.tar.gz)
-2. extract the archive (.zip or .7z) to the desired target directory
+2. extract the archive (.zip or .tar.gz) to the desired target directory
 3. navigate to the extracted directory
-4. execute DB-Matcher-v5.exe
+4. execute `DB-Matcher-v5`
 
 ### Manual installation (Linux) without git
 
