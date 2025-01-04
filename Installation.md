@@ -15,6 +15,7 @@
 ### Direkt ausführbar (empfohlen)
 
 1. Laden Sie das neueste Release unter dem [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) herunter (entweder .zip oder .7z)
+> Für Windows als [.zip](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_win_x86_64.zip) und [.tar.gz](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_win_x86_64.tar.gz)
 2. Extrahieren Sie das Archiv (.zip oder .7z) in das gewünschte Zielverzeichnis
 3. Navigieren Sie in das extrahierte Verzeichnis
 4. Führen Sie `DB-Matcher-v5.exe` aus
@@ -68,6 +69,16 @@ Führen Sie dann die folgenden Schritte aus:
 
 ## Linux
 
+### Direkt ausführbar (empfohlen)
+
+1. Laden Sie das neueste Release unter dem [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) herunter (entweder .zip oder .7z)
+> Für Linux als [.zip](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_linux_x86_64.zip) und [.tar.gz](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_linux_x86_64.tar.gz)
+2. Extrahieren Sie das Archiv (.zip oder .7z) in das gewünschte Zielverzeichnis
+3. Navigieren Sie in das extrahierte Verzeichnis
+4. Führen Sie `DB-Matcher-v5.exe` aus
+
+
+
 ### Manuelle Installation (Linux) ohne Git
 
 dies wurde auf Debian@Kernel_6.6.0@Xfce_4.18.4 (Kali Linux@Kali_2024.2) und Ubuntu 24.04 LTS getestet
@@ -113,6 +124,7 @@ dotnet run --no-build
 ### Directly executable (recommended)
 
 1. download the latest release under the [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) (either .zip or .7z)
+> For Windows as [.zip](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_win_x86_64.zip) and [.tar.gz](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_win_x86_64.tar.gz)
 2. extract the archive (.zip or .7z) to the desired target directory
 3. navigate to the extracted directory
 4. execute DB-Matcher-v5.exe
@@ -166,6 +178,14 @@ dotnet run --no-build
 ```
 
 ## Linux
+
+### Directly execuable (recommended)
+
+1. download the latest release under the [Release Tag](https://github.com/FaolanBig/DB-Matcher-v5/releases) (either .zip or .7z)
+> For Linux as [.zip](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_linux_x86_64.zip) and [.tar.gz](https://github.com/faolanbig/db-matcher-v5/releases/latest/download/DB-Matcher-v5_linux_x86_64.tar.gz)
+2. extract the archive (.zip or .7z) to the desired target directory
+3. navigate to the extracted directory
+4. execute DB-Matcher-v5.exe
 
 ### Manual installation (Linux) without git
 
