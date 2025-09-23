@@ -77,6 +77,10 @@ Führen Sie dann die folgenden Schritte aus:
 3. Navigieren Sie in das extrahierte Verzeichnis
 4. Führen Sie `DB-Matcher-v5` aus
 
+> ℹ️ eventuell muss DB-Matcher-v5 die Dateiberechtigung ´executable´ vergeben werden. Dies können Sie wie folgt tun:
+ 
+    chmod +x DB-Matcher-v5
+
 
 
 ### Manuelle Installation (Linux) ohne Git
@@ -186,6 +190,11 @@ dotnet run --no-build
 2. extract the archive (.zip or .tar.gz) to the desired target directory
 3. navigate to the extracted directory
 4. execute `DB-Matcher-v5`
+
+> ℹ️ You might have to give executable permission to the DB-Matcher-v5 executable. This can be done like this:
+
+    chmod +x DB-Matcher-v5
+
 
 ### Manual installation (Linux) without git
 
